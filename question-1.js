@@ -10,3 +10,22 @@ const techcoolPeople = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+
+let allPeople = [];
+let result = [];
+
+allPeople = [...techupPeople, ...techcoolPeople];
+result = allPeople.filter((item) => item.age < 20);
+
+//ลองย่อให้สั้นลง
+// let result = [...techupPeople, ...techcoolPeople].filter((item) => item.age < 20)
+
+
+console.log(result);
+// [
+//   { name: 'Alice', age: 17 },
+//   { name: 'Charlie', age: 16 },
+//   { name: 'Eve', age: 19 }
+// ]
+
+
